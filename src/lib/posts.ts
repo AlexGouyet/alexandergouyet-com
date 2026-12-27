@@ -1,3 +1,4 @@
+import type { GrillMeCopy } from "@/lib/grillMe";
 import type { Section } from "@/lib/projects";
 
 export type Post = {
@@ -23,6 +24,8 @@ export type Post = {
    * file under /public (e.g. "/prompts/rocky.md") holding the master prompt.
    */
   masterPrompt?: { href: string; subject: string; label?: string };
+  /** Copy for the Xander-Grills-Me card in the middle of the post. Falls back to a general pitch. */
+  grillMe?: GrillMeCopy;
 };
 
 export const posts: Post[] = [
@@ -36,6 +39,10 @@ export const posts: Post[] = [
       "My great-great-great-grandfather left us a 169-page memoir about escaping Russia. I had Claude turn it into a film for Christmas, using his own words.",
     readingTime: "2 min read",
     hero: "/images/morris-rod/hero.jpg",
+    grillMe: {
+      hook: "Want to build something for your own family?",
+      line: "Start with one sentence. Xander-Grills-Me, an app I built, asks you one question at a time until your idea is a real spec with mockups.",
+    },
     body: [
       { type: "p", text: "I'm in the south of France for Christmas with the French side of my family. I wanted to give them something very meaningful, especially my grandmother." },
       { type: "p", text: "I have a great-great-great-grandfather, Morris Rod, who we can call the writer in the family. He wrote a 169-page memoir in Yiddish about how he fled Russia and made it to the United States. It was translated into English by his granddaughter. He really had an interesting life." },
@@ -72,6 +79,10 @@ export const posts: Post[] = [
     readingTime: "9 min read",
     hero: "/images/rocky/hero.jpg",
     masterPrompt: { href: "/prompts/rocky.md", subject: "Rocky, a five-legged 3D-printed desk robot" },
+    grillMe: {
+      hook: "Get the hard questions before you build, not after.",
+      line: "I heard about the plug-in boards once the soldering was done. Pitch your next app idea to Xander-Grills-Me and it asks the questions first, one at a time, until you have a real spec.",
+    },
     body: [
       {
         type: "p",
@@ -293,6 +304,10 @@ export const posts: Post[] = [
     excerpt: "",
     readingTime: "7 min read",
     hero: "/images/gauntlet-part-three/cohort.jpg",
+    grillMe: {
+      hook: "Could your idea survive the interview?",
+      line: "Pitch it to Xander-Grills-Me, an app I built, and pick who's asking: a builder, an investor, an engineer or a user. You come out with a real spec and mockups.",
+    },
     body: [
       {
         type: "p",
@@ -476,6 +491,10 @@ export const posts: Post[] = [
     excerpt: "",
     readingTime: "6 min read",
     hero: "/images/gauntlet-part-two/byron-whiteboard.jpg",
+    grillMe: {
+      hook: "90% of the work is the spec. Start yours now.",
+      line: "Pitch a raw app idea in one sentence. Xander-Grills-Me, an app I built, asks you one question at a time until it's a real spec with mockups.",
+    },
     body: [
       {
         type: "p",
@@ -617,6 +636,10 @@ export const posts: Post[] = [
     excerpt: "",
     readingTime: "8 min read",
     hero: "/images/the-doorway/ribbon-cutting.jpg",
+    grillMe: {
+      hook: "If the right person held the door, could you pitch your idea?",
+      line: "Practice on Xander-Grills-Me, an app I built. Give it one sentence and it asks you one question at a time until you have a real spec with mockups.",
+    },
     body: [
       {
         type: "italic-p",
