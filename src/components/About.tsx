@@ -24,7 +24,7 @@ export function About() {
             sport. Campuses across Texas, plus a fully remote program. I got here through
             Gauntlet AI, which I wrote about{" "}
             <a
-              href="/blog"
+              href="/blog/the-doorway"
               className="text-[color:var(--accent)] hover:underline"
             >
               here
