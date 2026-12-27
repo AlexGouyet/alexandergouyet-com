@@ -1,4 +1,5 @@
 import { Hero } from "@/components/Hero";
+import { LatestWriting } from "@/components/LatestWriting";
 import { About } from "@/components/About";
 import { ProjectsGrid } from "@/components/ProjectsGrid";
 import { GrillMeCard } from "@/components/GrillMeCard";
@@ -12,6 +13,7 @@ export default function Home() {
         <GrillMeCard />
       </section>
       <ProjectsGrid />
+      <LatestWriting />
       <About />
       <Footer />
     </main>

@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/blog`,
     siteName: "Alexander Gouyet",
     type: "website",
+    images: ["/opengraph-image"],
   },
 };
 
@@ -66,7 +67,7 @@ export default function BlogIndexPage() {
                 {post.title}
               </h2>
               <p className="text-[color:var(--fg-dim)] leading-relaxed">
-                {post.excerpt}
+                {post.excerpt || post.subtitle}
               </p>
               <div className="mt-3 text-xs font-mono text-[color:var(--fg-muted)] group-hover:text-[color:var(--accent)] transition-colors">
                 Read →

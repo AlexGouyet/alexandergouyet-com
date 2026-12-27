@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { projects } from "@/lib/projects";
+import { projectTiles } from "@/lib/projects";
 import { TiltCard } from "@/components/TiltCard";
 
 export function ProjectsGrid() {
@@ -13,13 +13,12 @@ export function ProjectsGrid() {
           Projects
         </div>
         <div className="text-[color:var(--fg-dim)] text-lg max-w-3xl">
-          Four projects I&apos;ve shipped across the last ten years. Some have live demos, some
-          have App Store links, some are case studies.
+          Things I&apos;ve built across the last ten years.
         </div>
       </div>
 
       <div className="grid gap-4 md:grid-cols-2">
-        {projects.map((p, i) => (
+        {projectTiles.map((p, i) => (
           <motion.div
             key={p.slug}
             initial={{ opacity: 0, y: 12 }}
@@ -29,7 +28,7 @@ export function ProjectsGrid() {
           >
             <TiltCard className="h-full">
             <Link
-              href={`/projects/${p.slug}`}
+              href={p.href}
               className="group relative block h-full rounded-2xl border border-[color:var(--border)] bg-[color:var(--bg-card)] overflow-hidden transition-all hover:border-[color:var(--fg-muted)] hover:bg-[color:var(--bg-raised)] hover:shadow-[0_30px_60px_-25px_rgba(0,0,0,0.8)]"
               style={
                 {
@@ -50,6 +49,7 @@ export function ProjectsGrid() {
                 <div className="relative aspect-[16/10] overflow-hidden bg-[color:var(--bg-raised)]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
+                    loading="lazy"
                     src={p.hero}
                     alt={p.title}
                     className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
