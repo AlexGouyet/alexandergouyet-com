@@ -70,7 +70,7 @@ export default async function ProjectPage({
           href="/"
           className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[color:var(--fg-muted)] hover:text-[color:var(--accent)] transition-colors mb-10"
         >
-          ← All projects
+          ← Home
         </Link>
 
         <div className="flex items-center gap-3 mb-4">

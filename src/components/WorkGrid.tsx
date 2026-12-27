@@ -2,25 +2,16 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { projectTiles } from "@/lib/projects";
+import { work } from "@/lib/work";
 import { TiltCard } from "@/components/TiltCard";
 
-export function ProjectsGrid() {
+export function WorkGrid() {
   return (
     <section className="relative z-10 max-w-5xl mx-auto px-6 py-16 border-t border-[color:var(--border)]">
-      <div className="grid md:grid-cols-[180px_1fr] gap-8 mb-10">
-        <div className="text-xs uppercase tracking-[0.2em] text-[color:var(--fg-muted)] font-mono pt-1">
-          Projects
-        </div>
-        <div className="text-[color:var(--fg-dim)] text-lg max-w-3xl">
-          Things I&apos;ve built across the last ten years.
-        </div>
-      </div>
-
       <div className="grid gap-4 md:grid-cols-2">
-        {projectTiles.map((p, i) => (
+        {work.map((p, i) => (
           <motion.div
-            key={p.slug}
+            key={p.href}
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
@@ -54,32 +45,21 @@ export function ProjectsGrid() {
                     alt={p.title}
                     className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                   />
-                  {p.featured && (
-                    <span className="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-wider px-2 py-1 rounded-md bg-black/60 backdrop-blur text-[color:var(--accent)]">
-                      Featured
-                    </span>
-                  )}
                 </div>
               ) : (
                 <div className="relative aspect-[16/10] bg-gradient-to-br from-[color:var(--bg-raised)] to-[color:var(--bg-card)] flex items-center justify-center overflow-hidden">
                   <span className="text-7xl opacity-40 group-hover:scale-110 transition-transform duration-500">
                     {p.emoji}
                   </span>
-                  {p.featured && (
-                    <span className="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-wider px-2 py-1 rounded-md bg-black/60 backdrop-blur text-[color:var(--accent)]">
-                      Featured
-                    </span>
-                  )}
                 </div>
               )}
               <div className="p-6">
                 <div className="flex items-start justify-between gap-3 mb-2">
                   <div className="flex items-start gap-2.5">
-                    <span className="text-xl leading-none mt-0.5">{p.emoji}</span>
                     <div>
-                      <h3 className="text-lg font-semibold tracking-tight leading-snug group-hover:text-[color:var(--card-accent)] transition-colors">
+                      <h2 className="text-lg font-semibold tracking-tight leading-snug group-hover:text-[color:var(--card-accent)] transition-colors">
                         {p.title}
-                      </h3>
+                      </h2>
                       {p.brand && (
                         <div className="text-[11px] font-mono text-[color:var(--fg-muted)] tracking-wide mt-0.5 uppercase">
                           {p.brand}
@@ -91,19 +71,9 @@ export function ProjectsGrid() {
                     {p.year}
                   </span>
                 </div>
-                <p className="text-sm text-[color:var(--fg-dim)] leading-relaxed mb-4 mt-3">
-                  {p.tagline}
+                <p className="text-sm text-[color:var(--fg-dim)] leading-relaxed mt-3">
+                  {p.summary}
                 </p>
-                <div className="flex flex-wrap gap-2">
-                  {p.stack.slice(0, 6).map((t) => (
-                    <span
-                      key={t}
-                      className="text-sm font-mono px-3 py-1.5 rounded-lg border border-[color:var(--border)] text-[color:var(--fg-dim)]"
-                    >
-                      {t}
-                    </span>
-                  ))}
-                </div>
               </div>
             </Link>
             </TiltCard>

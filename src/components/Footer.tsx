@@ -9,10 +9,10 @@ export function Footer() {
         </div>
         <div className="flex flex-wrap gap-x-8 gap-y-2 text-sm text-[color:var(--fg-dim)]">
           <Link
-            href="/blog"
+            href="/"
             className="hover:text-[color:var(--accent)] transition-colors"
           >
-            Writing
+            Home
           </Link>
           <a
             href="mailto:alexandergouyet@gmail.com"

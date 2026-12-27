@@ -24,7 +24,7 @@ export function GET() {
 <rss version="2.0">
   <channel>
     <title>Alexander Gouyet</title>
-    <link>${SITE_URL}/blog</link>
+    <link>${SITE_URL}</link>
     <description>Notes from the field</description>
     <language>en</language>
 ${items}
