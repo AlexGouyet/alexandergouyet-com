@@ -27,6 +27,41 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "morris-rod",
+    title: "I Turned My Ancestor's Memoir Into a Movie with Claude",
+    subtitle: "169 pages I never connected with, until they became a film.",
+    date: "2026-12-27",
+    displayDate: "December 27, 2026",
+    excerpt:
+      "My great-great-great-grandfather left us a 169-page memoir about escaping Russia. I had Claude turn it into a film for Christmas, using his own words.",
+    readingTime: "2 min read",
+    hero: "/images/morris-rod/hero.jpg",
+    body: [
+      { type: "p", text: "I'm in the south of France for Christmas with the French side of my family. I wanted to give them something very meaningful, especially my grandmother." },
+      { type: "p", text: "I have a great-great-great-grandfather, Morris Rod, who we can call the writer in the family. He wrote a 169-page memoir in Yiddish about how he fled Russia and made it to the United States. It was translated into English by his granddaughter. He really had an interesting life." },
+      { type: "p", text: "I was introduced to this text years ago, but never really connected with it, because it's a lot to read. I was frustrated, because I feel like this is a very important document." },
+      { type: "p", text: "So I had my Claude agent use Gemini's video generation tool to create a movie of Morris's life." },
+      {
+        type: "video",
+        src: "/images/morris-rod/reel.mp4",
+        poster: "/images/morris-rod/reel-poster.jpg",
+        portrait: true,
+        caption: "How it came together, with clips from the film (2.5 min)",
+      },
+      { type: "p", text: "What's so interesting is that it's true to his word. The videos are completely AI generated, but the narration is from the memoir." },
+      { type: "p", text: "It wasn't perfect. One Morris looked like Adrien Brody." },
+      { type: "image", src: "/images/morris-rod/morris-before-after.jpg", alt: "Two AI-generated versions of young Morris holding a bottle of vinegar, before and after fixing his face", caption: "AI-generated: Morris at 24, before and after" },
+      { type: "p", text: "In one shot his future wife was a brunette, and in the next she looked like Greta Thunberg." },
+      { type: "image", src: "/images/morris-rod/gitel-before-after.jpg", alt: "Two AI-generated shots of the same scene showing two different women", caption: "AI-generated: supposedly the same woman, seconds apart. Also fixed." },
+      { type: "p", text: "He had to crouch in a field at night so the Russian soldiers wouldn't shoot. He had to swim across a pond into Germany. He had to carry his hats across the Brooklyn Bridge, because he wasn't allowed on the trolley. These things suddenly mean a lot more to me, because I have this vivid picture of him now." },
+      { type: "image", src: "/images/morris-rod/real-photo.jpg", alt: "Black and white 1920s photograph of a large family in front of a farmhouse, with Morris Rod seated in the middle in a black skullcap", caption: "The real photo, from his birthday party in Massachusetts in the 1920s. Morris is seated in the middle, in the black skullcap." },
+      { type: "p", text: "It's also what he wanted. He starts by saying he's writing for future generations, to show:" },
+      { type: "quote", text: "\u201cwhat courage they had, to cope, even in bad times, without a whimper.\u201d" },
+      { type: "p", text: "This story has always been there. It just wasn't in a format that was meaningful to me. There's all this data out there that just needs to be turned into interesting forms to be relevant." },
+      { type: "p", text: "What's sitting in your family's drawer?" },
+    ],
+  },
+  {
     slug: "rocky",
     title: "I Built a Five-Legged Robot with Claude",
     subtitle: "Rocky: from a Project Hail Mary idea to a robot that walks, talks and waves.",
