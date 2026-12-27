@@ -43,7 +43,7 @@ export function About() {
             >
               Pipeline Lobster
             </a>
-            , a lead-to-proposal engine that won the Sales Molty at Moltathon ATX 2025.
+            , a lead-to-proposal engine that won the Sales Molty at Moltathon ATX 2026.
           </p>
           <p className="text-sm text-[color:var(--fg-muted)]">
             US / French dual citizen · English, French, Spanish

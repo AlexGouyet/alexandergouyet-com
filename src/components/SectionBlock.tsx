@@ -217,12 +217,13 @@ export function SectionBlock({ section }: { section: Section }) {
           : section.size === "large"
           ? "w-full"
           : section.aspect === "square"
-          ? "max-w-md mx-auto"
+          ? "w-full max-w-md mx-auto"
           : "w-full";
       return (
         <figure className="my-8">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
+            loading="lazy"
             src={section.src}
             alt={section.alt}
             className={`${sizeClass} ${aspectClass} rounded-xl border border-[color:var(--border)]`}
@@ -242,6 +243,7 @@ export function SectionBlock({ section }: { section: Section }) {
             <figure key={i} className="space-y-1">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
+                loading="lazy"
                 src={img.src}
                 alt={img.alt}
                 className="w-full aspect-square object-cover rounded-lg border border-[color:var(--border)]"

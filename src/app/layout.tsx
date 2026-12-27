@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Track } from "@/components/Track";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,6 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  alternates: { types: { "application/rss+xml": "/rss.xml" } },
   title: "Alexander Gouyet — Builder & Sales Operator",
   description:
     "Cross-disciplinary builder shipping sales pipelines, autonomous agents, and mobile apps across drones, agtech, and corporate wellness.",
@@ -36,7 +40,10 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col relative">{children}</body>
+      <body className="min-h-full flex flex-col relative">
+        {children}
+        <Track />
+      </body>
     </html>
   );
 }

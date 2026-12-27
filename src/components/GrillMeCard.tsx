@@ -1,4 +1,5 @@
-import { DEFAULT_GRILL_ME, GRILL_ME_URL, type GrillMeCopy } from "@/lib/grillMe";
+import { GrillMeLink } from "@/components/Track";
+import { DEFAULT_GRILL_ME, type GrillMeCopy } from "@/lib/grillMe";
 
 export function GrillMeCard({
   copy = DEFAULT_GRILL_ME,
@@ -21,14 +22,11 @@ export function GrillMeCard({
         </p>
         <p className="text-sm leading-relaxed text-[color:var(--fg-dim)]">{copy.line}</p>
       </div>
-      <a
-        href={GRILL_ME_URL}
-        target="_blank"
-        rel="noreferrer"
+      <GrillMeLink
         className="shrink-0 self-start sm:self-center rounded-full px-5 py-2.5 text-sm font-semibold bg-[color:var(--accent)] text-[#0a0a0b] hover:opacity-90 transition-opacity"
       >
         Grill my idea →
-      </a>
+      </GrillMeLink>
     </aside>
   );
 }

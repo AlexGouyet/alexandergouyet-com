@@ -24,10 +24,46 @@ export type Project = {
   stack: string[];
   links: { label: string; href: string }[];
   accent: string;
-  featured?: boolean;
   hero?: string;
   body?: Section[];
 };
+
+/** What a project tile on the homepage needs. `href` is where the tile goes. */
+export type ProjectTile = Pick<Project, "slug" | "title" | "brand" | "emoji" | "year" | "tagline" | "stack" | "accent" | "hero"> & {
+  href: string;
+  featured?: boolean;
+};
+
+/** Newest builds, shown first on the homepage. Their full write-ups are blog posts. */
+export const recentBuilds: ProjectTile[] = [
+  {
+    slug: "rocky",
+    href: "/blog/rocky",
+    title: "I Built a Five-Legged Robot with Claude",
+    brand: "Rocky",
+    emoji: "🪨",
+    year: "2026",
+    tagline:
+      "A 3D-printed desk robot modeled after Rocky from Project Hail Mary. He walks, sits, waves, dances, has a glowing eye with moods, and you can talk to him.",
+    stack: ["Claude", "CAD", "3D printing", "Soldering"],
+    accent: "#f97316",
+    hero: "/images/rocky/hero.jpg",
+    featured: true,
+  },
+  {
+    slug: "morris-rod",
+    href: "/blog/morris-rod",
+    title: "I Turned My Ancestor's Memoir Into a Movie with Claude",
+    brand: "Morris Rod",
+    emoji: "🎬",
+    year: "2026",
+    tagline:
+      "My great-great-great-grandfather left us a 169-page memoir about escaping Russia. I had Claude turn it into a film for Christmas, using his own words.",
+    stack: ["Claude", "Gemini video"],
+    accent: "#eab308",
+    hero: "/images/morris-rod/hero.jpg",
+  },
+];
 
 export const projects: Project[] = [
   {
@@ -35,7 +71,7 @@ export const projects: Project[] = [
     title: "AI Sales Agent for Corporate Wellness",
     brand: "Swift Fit Sales Agent",
     emoji: "🤖",
-    year: "2024 – Present",
+    year: "2024 – 2026",
     tagline:
       "Built a full AI-powered sales agent for corporate wellness. A Claude Code plugin orchestrates HubSpot, Notion, Asana, Slack, and Gmail daily. Pipeline Lobster — the lead-to-proposal automation inside it — 🏆 won the Sales Molty at the Antler VC / Moltathon ATX 2026 Hackathon.",
     stack: ["Claude Code", "Node.js", "TypeScript", "React", "Vite", "Tailwind", "HubSpot", "Notion", "Vercel"],
@@ -44,8 +80,7 @@ export const projects: Project[] = [
       { label: "Loom demo", href: "https://www.loom.com/share/770f552c35b645fd87a88579e30f035e" },
     ],
     accent: "#f97316",
-    featured: true,
-    hero: "/images/pipeline-lobster/pipeline_lobster_hero.png",
+    hero: "/images/pipeline-lobster/pipeline_lobster_hero.jpg",
     body: [
       {
         type: "loom",
@@ -390,7 +425,7 @@ export const projects: Project[] = [
       },
       {
         type: "image",
-        src: "/images/refraction/refraction_isocrone.png",
+        src: "/images/refraction/refraction_isocrone.jpg",
         alt: "Mapbox isochrone showing robot-reachable territory",
         caption: "A Mapbox isochrone — the colored region shows everywhere the REV-1 could actually reach in a given travel time, accounting for hills and routing, not just radial distance.",
       },
@@ -414,6 +449,11 @@ export const projects: Project[] = [
       },
     ],
   },
+];
+
+export const projectTiles: ProjectTile[] = [
+  ...recentBuilds,
+  ...projects.map((p) => ({ ...p, href: `/projects/${p.slug}` })),
 ];
 
 export function getProject(slug: string): Project | undefined {
