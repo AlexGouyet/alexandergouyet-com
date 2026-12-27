@@ -9,12 +9,12 @@ export function GrillMeCard({
 }) {
   return (
     <aside
-      aria-label="Try Grill Me"
+      aria-label="Try Xander-Grills-Me"
       className={`p-6 rounded-xl border border-[color:var(--accent)]/40 bg-[color:var(--bg-card)] flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8 ${className}`}
     >
       <div className="flex-1">
         <div className="text-xs font-mono uppercase tracking-widest text-[color:var(--accent)] mb-2">
-          Grill Me
+          Xander-Grills-Me
         </div>
         <p className="text-lg font-semibold tracking-tight leading-snug text-[color:var(--fg)] mb-2">
           {copy.hook}

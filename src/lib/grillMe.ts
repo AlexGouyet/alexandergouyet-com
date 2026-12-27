@@ -5,14 +5,14 @@ export const GRILL_ME_URL = "https://grill-me-app.vercel.app";
 export type GrillMeCopy = {
   /** Headline. Tie it to what the reader just read. */
   hook: string;
-  /** One or two sentences on what Grill Me does for them. */
+  /** One or two sentences on what Xander-Grills-Me does for them. */
   line: string;
 };
 
 /** Used on the homepage and on any post without its own `grillMe` copy. */
 export const DEFAULT_GRILL_ME: GrillMeCopy = {
   hook: "Got an app idea you keep putting off?",
-  line: "Pitch it in one sentence. Grill Me, an app I built, asks you one question at a time until it's a real spec with mockups.",
+  line: "Pitch it in one sentence. Xander-Grills-Me, an app I built, asks you one question at a time until it's a real spec with mockups.",
 };
 
 /** How far from the exact middle (as a share of the text) a section break can be and still win. */

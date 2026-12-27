@@ -24,7 +24,7 @@ export type Post = {
    * file under /public (e.g. "/prompts/rocky.md") holding the master prompt.
    */
   masterPrompt?: { href: string; subject: string; label?: string };
-  /** Copy for the Grill Me card in the middle of the post. Falls back to a general pitch. */
+  /** Copy for the Xander-Grills-Me card in the middle of the post. Falls back to a general pitch. */
   grillMe?: GrillMeCopy;
 };
 
@@ -41,7 +41,7 @@ export const posts: Post[] = [
     hero: "/images/morris-rod/hero.jpg",
     grillMe: {
       hook: "Want to build something for your own family?",
-      line: "Start with one sentence. Grill Me, an app I built, asks you one question at a time until your idea is a real spec with mockups.",
+      line: "Start with one sentence. Xander-Grills-Me, an app I built, asks you one question at a time until your idea is a real spec with mockups.",
     },
     body: [
       { type: "p", text: "I'm in the south of France for Christmas with the French side of my family. I wanted to give them something very meaningful, especially my grandmother." },
@@ -81,7 +81,7 @@ export const posts: Post[] = [
     masterPrompt: { href: "/prompts/rocky.md", subject: "Rocky, a five-legged 3D-printed desk robot" },
     grillMe: {
       hook: "Get the hard questions before you build, not after.",
-      line: "I heard about the plug-in boards once the soldering was done. Pitch your next app idea to Grill Me and it asks the questions first, one at a time, until you have a real spec.",
+      line: "I heard about the plug-in boards once the soldering was done. Pitch your next app idea to Xander-Grills-Me and it asks the questions first, one at a time, until you have a real spec.",
     },
     body: [
       {
@@ -306,7 +306,7 @@ export const posts: Post[] = [
     hero: "/images/gauntlet-part-three/cohort.jpg",
     grillMe: {
       hook: "Could your idea survive the interview?",
-      line: "Pitch it to Grill Me, an app I built, and pick who's asking: a builder, an investor, an engineer or a user. You come out with a real spec and mockups.",
+      line: "Pitch it to Xander-Grills-Me, an app I built, and pick who's asking: a builder, an investor, an engineer or a user. You come out with a real spec and mockups.",
     },
     body: [
       {
@@ -493,7 +493,7 @@ export const posts: Post[] = [
     hero: "/images/gauntlet-part-two/byron-whiteboard.jpg",
     grillMe: {
       hook: "90% of the work is the spec. Start yours now.",
-      line: "Pitch a raw app idea in one sentence. Grill Me, an app I built, asks you one question at a time until it's a real spec with mockups.",
+      line: "Pitch a raw app idea in one sentence. Xander-Grills-Me, an app I built, asks you one question at a time until it's a real spec with mockups.",
     },
     body: [
       {
@@ -638,7 +638,7 @@ export const posts: Post[] = [
     hero: "/images/the-doorway/ribbon-cutting.jpg",
     grillMe: {
       hook: "If the right person held the door, could you pitch your idea?",
-      line: "Practice on Grill Me, an app I built. Give it one sentence and it asks you one question at a time until you have a real spec with mockups.",
+      line: "Practice on Xander-Grills-Me, an app I built. Give it one sentence and it asks you one question at a time until you have a real spec with mockups.",
     },
     body: [
       {
