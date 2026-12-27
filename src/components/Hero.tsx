@@ -18,11 +18,9 @@ export function Hero() {
           Alexander Gouyet · Austin, TX
         </div>
         <h1 className="text-4xl md:text-6xl font-semibold tracking-tight leading-[1.05] mb-8 max-w-4xl">
-          Cross-disciplinary builder shipping{" "}
-          <span className="text-[color:var(--accent)]">sales pipelines</span>,{" "}
-          <span className="text-[color:var(--accent)]">autonomous agents</span>, and{" "}
-          <span className="text-[color:var(--accent)]">mobile apps</span> across drones, agtech,
-          and corporate wellness.
+          I build{" "}
+          <span className="text-[color:var(--accent)]">AI tools for schools</span>, and{" "}
+          <span className="text-[color:var(--accent)]">robots, films and apps</span> on the side.
         </h1>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-3 text-sm text-[color:var(--fg-dim)]">
           <Link
