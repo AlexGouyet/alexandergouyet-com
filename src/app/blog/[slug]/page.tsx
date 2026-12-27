@@ -1,9 +1,12 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { posts, getPost } from "@/lib/posts";
 import { Footer } from "@/components/Footer";
 import { SectionBlock } from "@/components/SectionBlock";
+import { GrillMeCard } from "@/components/GrillMeCard";
+import { middleOfPost } from "@/lib/grillMe";
 import { PromptYourClaude } from "@/components/PromptYourClaude";
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -73,6 +76,7 @@ export default async function BlogPostPage({
   const masterPrompt = post.masterPrompt
     ? readFileSync(path.join(process.cwd(), "public", post.masterPrompt.href), "utf8")
     : null;
+  const grillMeIndex = middleOfPost(post.body);
 
   return (
     <main className="relative z-10 flex-1 w-full">
@@ -123,7 +127,10 @@ export default async function BlogPostPage({
 
         <div className="border-t border-[color:var(--border)] pt-8">
           {post.body.map((section, i) => (
-            <SectionBlock key={i} section={section} />
+            <Fragment key={i}>
+              {i === grillMeIndex && <GrillMeCard copy={post.grillMe} className="my-12" />}
+              <SectionBlock section={section} />
+            </Fragment>
           ))}
         </div>
 
