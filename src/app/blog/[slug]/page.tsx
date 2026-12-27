@@ -90,10 +90,10 @@ export default async function BlogPostPage({
       )}
       <article className="max-w-3xl mx-auto px-6 pt-16 pb-20">
         <Link
-          href="/blog"
+          href="/"
           className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[color:var(--fg-muted)] hover:text-[color:var(--accent)] transition-colors mb-10"
         >
-          ← All writing
+          ← Home
         </Link>
 
         <div className="flex items-center gap-3 mb-4 text-xs font-mono uppercase tracking-widest text-[color:var(--fg-muted)]">

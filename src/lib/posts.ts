@@ -30,6 +30,47 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "wooden-santa",
+    title: "I Turned a Wooden Santa Into a 3D Model with ChatGPT",
+    subtitle: "It took a few photos and a legal pad. Then I asked if I could just buy one.",
+    date: "2026-12-27",
+    displayDate: "December 27, 2026",
+    excerpt:
+      "On Christmas morning I sent ChatGPT photos of a pull-cord Santa. It gave me a 3D version you can take apart in your browser.",
+    readingTime: "2 min read",
+    hero: "/images/wooden-santa/hero.jpg",
+    body: [
+      { type: "p", text: "I'm in the south of France for Christmas, and there's a little wooden Santa here. You pull the cord and his arms and legs fly up." },
+      { type: "p", text: "I'd just seen a video about using ChatGPT to turn photos of a broken part into a file you can 3D print. So on Christmas morning I sent ChatGPT photos of Santa." },
+      { type: "p", text: "\"I want the cad design,\" I wrote. \"This needs to be perfect.\"" },
+      { type: "p", text: "It asked me a couple of questions. I told it: \"There's definitely more questions you should ask.\"" },
+      { type: "p", text: "So it asked more. How will you make it? How should the joints go together? When you let go of the bead, how does Santa settle? For scale, I laid him next to a legal pad." },
+      { type: "image", src: "/images/wooden-santa/santa-cord-pulled.jpg", alt: "The wooden Santa on a dark table with his cord pulled, arms and legs up, beside the edge of a legal pad", caption: "Cord pulled. The legal pad on the left set the scale.", size: "small" },
+      { type: "p", text: "Then I asked for the fun part: \"I want like a slider to explode out and back. In a live webpage.\"" },
+      { type: "p", text: "Less than five minutes later I had one. You can pull the cord, spin him around, and slide all 28 parts apart and back together. It also gave me the CAD file, assembly instructions and painting templates." },
+      {
+        type: "video",
+        src: "/images/wooden-santa/santa-3d.mp4",
+        poster: "/images/wooden-santa/santa-3d-poster.jpg",
+        portrait: true,
+        caption: "The 3D version: pulling the cord, then taking him apart",
+      },
+      { type: "p", text: "[Play with Santa yourself](https://pull-cord-santa-workshop-8f85.cabledrice32.chatgpt.site/)." },
+      { type: "p", text: "It isn't perfect. The measurements are estimates from photos, and nobody has built one yet to see if it really moves." },
+      { type: "p", text: "Then I asked what I probably should have asked first: \"Can we actually just buy this product instead of recreating it?\"" },
+      { type: "p", text: "Yes. It's called a jumping jack, or Hampelmann in German. A very similar one is 17 Australian dollars." },
+      { type: "p", text: "So I sent it another toy. This one is a light-up wheel. Ten minutes later I had that in 3D too, and you can [spin it and switch the lights on](https://rainbow-reel-studio-8f85.cabledrice32.chatgpt.site/)." },
+      {
+        type: "video",
+        src: "/images/wooden-santa/reel-3d.mp4",
+        poster: "/images/wooden-santa/reel-3d-poster.jpg",
+        portrait: true,
+        caption: "Toy number two",
+      },
+      { type: "p", text: "What would you take apart?" },
+    ],
+  },
+  {
     slug: "morris-rod",
     title: "I Turned My Ancestor's Memoir Into a Movie with Claude",
     subtitle: "169 pages I never connected with, until they became a film.",

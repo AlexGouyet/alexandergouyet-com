@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Link from "next/link";
 import { HeroScene } from "@/components/HeroScene";
 
 export function Hero() {
@@ -23,12 +22,6 @@ export function Hero() {
           <span className="text-[color:var(--accent)]">robots, films and apps</span> on the side.
         </h1>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-3 text-sm text-[color:var(--fg-dim)]">
-          <Link
-            href="/blog"
-            className="inline-flex items-center gap-2 rounded-full border border-[color:var(--accent)]/40 px-4 py-1.5 text-[color:var(--accent)] hover:border-[color:var(--accent)] hover:bg-[color:var(--accent)]/10 transition-colors"
-          >
-            Writing →
-          </Link>
           <a
             href="https://github.com/AlexGouyet"
             target="_blank"
