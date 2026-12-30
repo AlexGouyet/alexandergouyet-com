@@ -39,6 +39,10 @@ export const posts: Post[] = [
       "On Christmas morning I sent ChatGPT photos of a pull-cord Santa. It gave me a 3D version you can take apart in your browser.",
     readingTime: "2 min read",
     hero: "/images/wooden-santa/hero.jpg",
+    grillMe: {
+      hook: "\"There's definitely more questions you should ask.\"",
+      line: "That's what I told ChatGPT about Santa. Xander-Grills-Me, an app I built, does it for your app idea: one question at a time until it's a real spec with mockups.",
+    },
     body: [
       { type: "p", text: "I'm in the south of France for Christmas, and there's a little wooden Santa here. You pull the cord and his arms and legs fly up." },
       { type: "p", text: "I'd just seen a video about using ChatGPT to turn photos of a broken part into a file you can 3D print. So on Christmas morning I sent ChatGPT photos of Santa." },

@@ -17,13 +17,13 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   alternates: { types: { "application/rss+xml": "/rss.xml" } },
-  title: "Alexander Gouyet — Builder & Sales Operator",
+  title: "Alexander Gouyet | AI Growth Engineer",
   description:
-    "Cross-disciplinary builder shipping sales pipelines, autonomous agents, and mobile apps across drones, agtech, and corporate wellness.",
+    "AI Growth Engineer at Texas Sports Academy in Austin. I build AI tools for schools, and robots, films and apps on the side.",
   openGraph: {
     title: "Alexander Gouyet",
     description:
-      "Cross-disciplinary builder shipping sales pipelines, autonomous agents, and mobile apps across drones, agtech, and corporate wellness.",
+      "AI Growth Engineer at Texas Sports Academy in Austin. I build AI tools for schools, and robots, films and apps on the side.",
     url: "https://alexandergouyet.com",
     siteName: "Alexander Gouyet",
     type: "website",
