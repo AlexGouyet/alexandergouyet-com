@@ -1,6 +1,6 @@
 import type { Section } from "@/lib/projects";
 
-export const GRILL_ME_URL = "https://grill-me-app.vercel.app";
+export const GRILL_ME_URL = "https://grill.alexandergouyet.com";
 
 export type GrillMeCopy = {
   /** Headline. Tie it to what the reader just read. */
