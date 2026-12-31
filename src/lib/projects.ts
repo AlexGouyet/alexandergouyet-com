@@ -12,7 +12,7 @@ export type Section =
   | { type: "pdf"; src: string; title?: string; caption?: string }
   | { type: "video"; src: string; poster?: string; caption?: string; portrait?: boolean }
   | { type: "image"; src: string; alt: string; caption?: string; aspect?: "square" | "video" | "portrait"; size?: "small" | "medium" | "large" }
-  | { type: "prompt"; href: string; subject: string }
+  | { type: "prompt"; href: string; subject: string; /** Short card with a headline; the prompt text is folded. */ card?: { title: string; line: string } }
   | { type: "gallery"; images: { src: string; alt: string; caption?: string }[] };
 
 export type Project = {

@@ -245,6 +245,7 @@ export function SectionBlock({ section }: { section: Section }) {
           prompt={readFileSync(path.join(process.cwd(), "public", section.href), "utf8")}
           href={section.href}
           subject={section.subject}
+          card={section.card}
         />
       );
     case "gallery":
