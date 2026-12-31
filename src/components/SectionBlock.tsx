@@ -1,4 +1,7 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import Link from "next/link";
+import { PromptBlock } from "@/components/PromptBlock";
 import type { Section } from "@/lib/projects";
 
 /**
@@ -236,6 +239,14 @@ export function SectionBlock({ section }: { section: Section }) {
         </figure>
       );
     }
+    case "prompt":
+      return (
+        <PromptBlock
+          prompt={readFileSync(path.join(process.cwd(), "public", section.href), "utf8")}
+          href={section.href}
+          subject={section.subject}
+        />
+      );
     case "gallery":
       return (
         <div className="my-8 grid grid-cols-2 md:grid-cols-3 gap-3">
