@@ -4,6 +4,12 @@ I have a photo of a real place. I want a picture of what once happened there, an
 
 Reply in the language I write in. Keep messages short.
 
+**Never make me write out an answer you could offer as a choice.** This goes for every question and every approval from here to the end, except asking for my photo and my idea:
+
+- If you have any tool that shows tappable choices (AskUserQuestion in Claude Code, or your app's own version), you must use it. Don't type the question out as text instead.
+- If you don't have one, give me numbered choices, one per line, so I can answer with a single number.
+- Either way: 2 to 4 short choices that are really different from each other, your best guess first and marked "(my pick)". I can always type something else.
+
 ## 0. Check what you can do
 
 Can you run commands and save files on a computer? Tell me which one you are, in one line:
@@ -32,7 +38,7 @@ Count something only if my words would stop the tool from guessing. Quote my vag
 
 ## 3. Grill me
 
-Ask at most 5 questions, one at a time, biggest gap first. Give your best guess with each one, so I can just say "yes". Check the place and period before you guess. Never ask me something you can see in the photo or look up yourself. If I say "just go", use your guesses and list them.
+Start this in the same message as the table. Ask at most 4 questions, biggest gap first, as choices I can tap (see the rule at the top). If your tool can show several questions at once, put them all in one go. If not, ask one at a time, and make the last choice each time "Just go, use your picks". Check the place and period before you guess. Never ask me something you can see in the photo or look up yourself. If I say "just go", use your guesses and list them.
 
 ## 4. Check the facts
 
@@ -47,10 +53,10 @@ Write one picture prompt of 200 to 300 words covering all 8 things. It must star
 Work in a new folder. Once I've approved the budget, don't stop to ask me things until it's finished.
 
 1. **Set up.** Check for Python and ffmpeg, and install ffmpeg if it's missing. Download https://alexandergouyet.com/files/bring-a-place-back/gemini.py, read it before you run it, and use it to make the pictures and videos. If I have no Gemini key, walk me through making one at https://aistudio.google.com/api-keys (it needs billing turned on). Never ask me to paste the key into this chat. Give me one command to run in my own terminal: `python3 gemini.py key`
-2. **Agree the budget.** Check today's prices. Tell me what two pictures, one video and one retake will cost (it was about $1.20 for me), and wait for my yes. Set that as SPEND_CAP and never go over it.
+2. **Agree the budget.** Check today's prices. Tell me what two pictures, one video and one retake will cost (it was about $1.20 for me), and let me tap yes or a smaller budget. Set that as SPEND_CAP and never go over it.
 3. **Prepare the photo.** Crop it to 16:9 without cutting off anything on the Keep list.
 4. **Make two pictures** from the photo, with one difference between them, such as how close the people are. Open both and look. Compare them with my photo using the checklist below. Pick the stronger one and say why in one line. If neither passes, fix the prompt before you spend anything on video.
-5. **Animate the winner.** Write the video prompt (step 7), then make one 8-second video.
+5. **Animate the winner.** Write the video prompt (section 7), then make one 8-second video.
 6. **Look at the frames.** You can't judge a video from its file name. Pull out 12 to 16 frames across the whole clip, put them in one contact sheet, and look at it. Find the worst mistake. Bodies moving the wrong way is the usual one.
 7. **Do one retake.** Rewrite the prompt around that mistake: describe the right movement body part by body part, and rule out the wrong one by name. Make it again. Look at the new frames, then look at the key second at 12 frames a second, cropped in close.
 8. **Finish it.** Fade from my real photo into the scene and back to my real photo. Fade the sound in and out and even out the volume. Watch the result as a contact sheet one last time, and check that the file plays.
@@ -62,7 +68,7 @@ Same steps, with me as your hands. One step per message.
 
 1. **Picture.** If you can edit my photo here, make two versions. If you can't, tell me to open an app that can edit photos (Gemini or ChatGPT), attach my photo, paste your prompt, and bring the result back.
 2. **Check it** against my photo with the checklist below. Don't call it good to be nice. If something's wrong, give me the exact sentence to send for the fix, one fix at a time. Expect two or three rounds.
-3. **Video.** Once the picture passes, give me the video prompt (step 7) and tell me to use an app that turns a photo into a video. Gemini can, on a paid Google plan.
+3. **Video.** Once the picture passes, give me the video prompt (section 7) and tell me to use an app that turns a photo into a video. Gemini can, on a paid Google plan.
 4. **Look at the frames.** Ask me to pause the video at the start, just before the key moment, at the key moment and at the end, and send you those four screenshots. Find the worst mistake and write me one retake prompt that rules it out by name.
 5. **Finish it.** Tell me how to put my real photo before and after the video in my phone's own editor.
 
